@@ -286,6 +286,10 @@
   https://ostrovok.ru/hotel/russia/moscow/mid7466678/cosmos_hotel/  
   https://travel.yandex.ru/hotels/moscow/cosmos-moskva-vdnkh-otel/  
   https://101hotels.com/main/cities/moskva/gostintsa_kosmos.html
+* [Sunflower Авеню Отель](https://sunfloweravenue.ru), метро "Проспект Мира" 5 минут пешком, [на карте](https://yandex.ru/maps/org/sunflower_avenyu_otel_moskva_by_zont_hotel_group/179073066886/)  
+  https://ostrovok.ru/hotel/russia/moscow/mid8873685/sunflower_avenue_hotel/  
+  https://travel.yandex.ru/hotels/moscow/sunflower-aveniu-otel-moskva-by-zont-hotel-group/  
+  https://101hotels.com/main/cities/moskva/galereya_avenyu_otel.html
 * [Авиалюкс](http://hotelavialux.com/), метро "Аэропорт" 7-10 минут пешком, [на карте](https://yandex.ru/maps/org/avialyuks/1243421564/)  
   https://ostrovok.ru/hotel/russia/moscow/mid7395306/otel_avialiuks/  
   https://travel.yandex.ru/hotels/moscow/avialiuks/
@@ -313,12 +317,21 @@
 * [Ибис Павелецкая](https://accor.ru/moscow/ibis-moscow-paveletskaya/), метро "Серпуховская" 8-10 минут пешком, [на карте](https://yandex.ru/maps/org/ibis_moskva_paveletskaya/1049790223/)  
   https://ostrovok.ru/hotel/russia/moscow/mid7467292/ibis_moskva_paveletskaia/  
   https://travel.yandex.ru/hotels/moscow/ibis-moskva-paveletskaia/
+* [Cosmos Smart Москва Дубининская Отель](https://dubininskaya.cosmosgroup.ru), метро "Павелецкая" 8 минут пешком, [на карте](https://yandex.ru/maps/org/cosmos_smart_moskva_dubininskaya_otel/230010779589/)  
+  https://ostrovok.ru/hotel/russia/moscow/mid8734938/holiday_inn_express_moscow_paveletskaya/  
+  https://travel.yandex.ru/hotels/moscow/cosmos-smart-moskva-dubininskaia-otel/  
+  https://101hotels.com/main/cities/moskva/gostinitsa_cosmos_smart_moscow_dubininskaya.html
 * [Azimut Аэростар](https://azimuthotels.com/ru/moscow/azimut-hotel-aerostar), метро "Петровский парк" / "Динамо" 10 минут пешком, [на карте](https://yandex.ru/maps/org/azimut_otel_aerostar_moskva/1205389867/)  
   https://ostrovok.ru/hotel/russia/moscow/mid7598118/aerostar_hotel/  
   https://travel.yandex.ru/hotels/moscow/azimut-otel-aerostar-moskva/
 * [Novotel Центр](https://accor.ru/moscow/novotel-moscow-center/), метро "Менделеевская" 1-2 минуты пешком, [на карте](https://yandex.ru/maps/org/novotel_moskva_tsentr/1108225187/)  
   https://ostrovok.ru/hotel/russia/moscow/mid7806857/novotel_moskva_tsentr/  
-  https://travel.yandex.ru/hotels/moscow/novotel-moskva-tsentr/
+  https://travel.yandex.ru/hotels/moscow/novotel-moskva-tsentr/  
+  https://101hotels.com/main/cities/moskva/gostinitsa_novotel.html
+* [Ключевой элемент](https://key-element.ru), метро "Арбатская" 8 минут пешком, [на карте](https://yandex.ru/maps/org/klyuchevoy_element/1034560592/)  
+  https://ostrovok.ru/hotel/russia/moscow/mid7700817/element_hotel_/  
+  https://travel.yandex.ru/hotels/moscow/kliuchevoi-element/  
+  https://101hotels.com/main/cities/moskva/otel_element.html
 * [Максима Заря](https://maximahotels.ru/hotels/zarya/), метро "Окружная" 5-7 минут пешком, [на карте](https://yandex.ru/maps/org/maksima_zarya/1126103204/)  
   https://ostrovok.ru/hotel/russia/moscow/mid7597075/maxima_zarya_hotel/  
   https://travel.yandex.ru/hotels/moscow/maksima-zaria/
